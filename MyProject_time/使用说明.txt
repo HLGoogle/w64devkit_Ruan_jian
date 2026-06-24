@@ -1,0 +1,22 @@
+1 网址--   开源地址 https://github.com/skeeto/w64devkit/releases
+
+2 路径--   安装到路径C:\封装       ，再手动新建文件夹C:\封装\w64devkit\MyProject
+
+3 图标--   需要用专业网站转换图标https://iconifier.net/ 。 不用系统自带的。(生产的软件如果图标显示不正确，重命名文件刷新一下)
+
+3 测试--   把build.bat 和 main.c  放入MyProject 即可快速生成第一个软件，然后扔给AI改代码使用吧。
+
+
+
+
+
+
+
+
+
+
+关于图标的应用说明：最早用的那个 base64 生成的 my_clean_icon.ico 有问题。
+虽然 certutil -decode 能生成文件，但它不是一个标准的 Windows ICO 文件。
+里面缺少正确的图标头信息、尺寸信息或位图数据，导致 windres 直接报错：windres: icon file 'xxx.ico' does not contain icon data
+必须用专业的网站转换生成ioc，才能携带相关信息： https://iconifier.net/
+（本文件非必须，可移除）
